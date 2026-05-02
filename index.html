@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cyber Sleuth: Data Breach Detective</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Main Game Container -->
+    <div id="game-container">
+        
+        <!-- Case Briefing Screen (Initial) -->
+        <div id="briefing-screen" class="screen active">
+            <div class="briefing-content">
+                <h1 class="game-title">INSIDE BREACH</h1>
+                <h2 class="case-title">Data Breach Detective</h2>
+                <div class="briefing-text">
+                    <p class="briefing-intro">You've been hired as a digital forensic investigator to solve a critical data breach.</p>
+                    <div class="case-details">
+                        <h3>CASE BRIEFING</h3>
+                        <p><strong id="briefing-company">TechCorp Industries</strong> has suffered a serious security breach. <span id="briefing-breach-type">Proprietary source code</span> was leaked to a competitor over a 2-week period.</p>
+                        <p>Four employees had access to the stolen files. Your mission: analyze the digital evidence, identify the insider, and build an airtight case.</p>
+                    </div>
+                </div>
+                <button id="start-investigation-btn" class="primary-btn">START INVESTIGATION</button>
+            </div>
+        </div>
+
+        <!-- Main Investigation Screen -->
+        <div id="investigation-screen" class="screen">
+            
+            <!-- Top Navigation Bar -->
+            <div id="top-nav">
+                <button id="tab-case-files" class="nav-tab active">
+                    <span class="tab-icon">📁</span>
+                    <span class="tab-label">Case Files</span>
+                </button>
+                <button id="tab-detective-board" class="nav-tab">
+                    <span class="tab-icon">📌</span>
+                    <span class="tab-label">Detective Board</span>
+                </button>
+                <button id="submit-accusation-btn" class="nav-btn">
+                    <span>Submit Case</span>
+                </button>
+            </div>
+
+            <!-- Case Files View -->
+            <div id="case-files-view" class="view-container active">
+                <div class="view-header">
+                    <h2>Evidence Files</h2>
+                    <p class="view-subtitle">Review all available evidence</p>
+                </div>
+                <div id="case-files-content" class="files-list">
+                    <!-- Folders will be generated here -->
+                </div>
+            </div>
+
+            <!-- Detective Board View -->
+            <div id="detective-board-view" class="view-container">
+                <div class="board-header">
+                    <h2>Detective Board</h2>
+                    <button id="board-help-btn" class="help-icon-btn" title="Help">?</button>
+                    <p class="board-subtitle">Tap evidence to add to board. Tap cards to connect them. Tap connections to remove.</p>
+                    <div class="board-controls">
+                        <button id="clear-board-btn" class="icon-btn" title="Clear Board">🗑️</button>
+                        <button id="zoom-in-btn" class="icon-btn" title="Zoom In">🔍+</button>
+                        <button id="zoom-out-btn" class="icon-btn" title="Zoom Out">🔍-</button>
+                    </div>
+                </div>
+                
+                <div id="board-container">
+                    <canvas id="board-canvas"></canvas>
+                    <div id="board-evidence-container"></div>
+                </div>
+
+                <!-- Evidence Sidebar -->
+                <div id="evidence-sidebar">
+                    <h3>Evidence</h3>
+                    <div id="evidence-list">
+                        <!-- Evidence items will be generated here -->
+                    </div>
+                </div>
+                
+                <!-- Sidebar Toggle Button (Mobile) -->
+                <button id="sidebar-toggle-btn" class="sidebar-toggle" title="Toggle Evidence">
+                    📁
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Evidence Viewer Modal -->
+        <div id="evidence-viewer" class="modal">
+            <div class="modal-content evidence-modal">
+                <button class="modal-close" id="close-evidence-viewer">×</button>
+                <div id="evidence-viewer-content">
+                    <!-- Evidence details will be inserted here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Accusation Modal -->
+        <div id="accusation-modal" class="modal">
+            <div class="modal-content accusation-modal">
+                <button class="modal-close" id="close-accusation-modal">×</button>
+                <h2>Submit Your Accusation</h2>
+                <p class="modal-subtitle">Who is responsible for the data breach?</p>
+                
+                <div id="suspect-selection">
+                    <!-- Suspect cards will be generated here -->
+                </div>
+
+                <div class="reasoning-section">
+                    <label for="accusation-reasoning">Your Reasoning:</label>
+                    <textarea id="accusation-reasoning" placeholder="Explain your conclusion based on the evidence..."></textarea>
+                </div>
+
+                <button id="submit-final-accusation" class="primary-btn" disabled>Submit Accusation</button>
+            </div>
+        </div>
+
+        <!-- Resolution Screen -->
+        <div id="resolution-screen" class="screen">
+            <div class="resolution-content">
+                <div id="resolution-result">
+                    <!-- Result will be inserted here -->
+                </div>
+                <div id="resolution-explanation">
+                    <!-- Explanation will be inserted here -->
+                </div>
+                <button id="restart-game-btn" class="primary-btn">New Investigation</button>
+            </div>
+        </div>
+
+        <!-- Tutorial Overlay -->
+        <div id="tutorial-overlay" class="tutorial">
+            <div class="tutorial-content">
+                <h3>Investigation Guide</h3>
+                <div class="tutorial-steps">
+                    <div class="tutorial-step">
+                        <span class="step-number">1</span>
+                        <p><strong>Review Evidence:</strong> Examine emails, logs, and profiles in the Case Files tab</p>
+                    </div>
+                    <div class="tutorial-step">
+                        <span class="step-number">2</span>
+                        <p><strong>Build Your Case:</strong> Tap evidence in the sidebar to add to the board. Tap cards once to start a connection, then tap another card to link them.</p>
+                    </div>
+                    <div class="tutorial-step">
+                        <span class="step-number">3</span>
+                        <p><strong>Submit Accusation:</strong> When ready, identify the culprit and explain your reasoning based on the evidence</p>
+                    </div>
+                </div>
+                <button id="close-tutorial" class="primary-btn">Got It!</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script type="module" src="./game.js"></script>
+    <script src="game.js"></script>
+    <script>
+    fetch('game_config.json')
+    .then(res => res.json())
+    .then(config => {
+      window.gameConfig = config;
+      window.mode = 'play';
+
+      if (typeof run === "function") {
+         run('play');
+      } else {
+         console.error("run() not found");
+      }
+     });
+  </script>
+</body>
+</html>

@@ -1,0 +1,232 @@
+{
+  "caseTitle": "The TechCorp Data Breach",
+  "companyName": "TechCorp Industries",
+  "breachType": "proprietary source code",
+  
+  "suspects": [
+    {
+      "id": "sarah_chen",
+      "name": "Rhea Medina",
+      "role": "Senior Developer",
+      "assetId": "suspect_sarah_chen",
+      "background": "Talented developer with 5 years at TechCorp. Recently passed over for promotion to Lead Developer position.",
+      "motive": "Resentment over missed promotion",
+      "alibi": "Claims to have been working from home during breach period"
+    },
+    {
+      "id": "marcus_rodriguez",
+      "name": "Aydan Zaffran",
+      "role": "IT Administrator",
+      "assetId": "suspect_marcus_rodriguez",
+      "background": "IT Administrator with full system access. Manages all servers and user accounts.",
+      "motive": "Has complete access to all systems",
+      "alibi": "Was on-site during most of the breach period"
+    },
+    {
+      "id": "jennifer_park",
+      "name": "Queen Iznora",
+      "role": "Project Manager",
+      "assetId": "suspect_jennifer_park",
+      "background": "Project Manager overseeing the stolen project. Recently divorced, facing financial difficulties.",
+      "motive": "Significant personal debt and financial pressure",
+      "alibi": "Worked late several nights during breach period"
+    },
+    {
+      "id": "david_kim",
+      "name": "Aqeef Ardan",
+      "role": "Security Analyst",
+      "assetId": "suspect_david_kim",
+      "background": "Security Analyst responsible for detecting breaches. Ironically, he discovered this breach.",
+      "motive": "Perfect inside knowledge of security systems",
+      "alibi": "Was the one who reported the breach"
+    }
+  ],
+  
+  "culpritId": "jennifer_park",
+  
+  "evidence": [
+    {
+      "id": "email_001",
+      "type": "email",
+      "category": "Emails",
+      "title": "RE: Promotion Decision",
+      "from": "HR Department",
+      "to": "Rhea Medina",
+      "date": "2024-01-15",
+      "content": "Dear Medina,\n\nAfter careful consideration, we've decided to offer the Lead Developer position to an external candidate. We value your contributions and hope you'll continue to grow with TechCorp.\n\nBest regards,\nHR Team",
+      "significance": "red_herring",
+      "clueValue": 1
+    },
+    {
+      "id": "email_002",
+      "type": "email",
+      "category": "Emails",
+      "title": "Confidential Inquiry",
+      "from": "external.contact@competitor.com",
+      "to": "queen.iznora@techcorp.com",
+      "date": "2024-01-20",
+      "content": "Iznora,\n\nThank you for reaching out. We're very interested in the materials you mentioned. The compensation we discussed should help with your situation. Please use the secure transfer method we provided.\n\nRegards,\nJ.M.",
+      "significance": "critical",
+      "clueValue": 5
+    },
+    {
+      "id": "email_003",
+      "type": "email",
+      "category": "Emails",
+      "title": "Late Night Work",
+      "from": "Queen Iznora",
+      "to": "Team",
+      "date": "2024-01-25",
+      "content": "Team,\n\nI'll be working late this week to catch up on project documentation. If you need me, I'll be in the office after hours.\n\nIznora",
+      "significance": "critical",
+      "clueValue": 4
+    },
+    {
+      "id": "email_004",
+      "type": "email",
+      "category": "Emails",
+      "title": "Password Reset Request",
+      "from": "IT Support (Fake)",
+      "to": "Aydan Zaffran",
+      "date": "2024-01-18",
+      "content": "Aydan,\n\nWe've detected unusual activity on your account. Please verify your credentials by clicking this link: [secure-verify-techcorp.com]\n\nIT Security Team",
+      "significance": "critical",
+      "clueValue": 4
+    },
+    {
+      "id": "email_005",
+      "type": "email",
+      "category": "Emails",
+      "title": "System Access Review",
+      "from": "Aqeef Ardan",
+      "to": "Security Team",
+      "date": "2024-01-10",
+      "content": "Team,\n\nCompleting quarterly access review. All admin accounts show normal activity. Aydan's account has standard admin privileges.\n\nAqeef",
+      "significance": "neutral",
+      "clueValue": 2
+    },
+    {
+      "id": "email_006",
+      "type": "email",
+      "category": "Emails",
+      "title": "Financial Stress",
+      "from": "Queen Iznora",
+      "to": "friend@personal.com",
+      "date": "2024-01-12",
+      "content": "I don't know what to do. The divorce settlement is killing me financially. I need to find a way to make extra money fast. The bills are piling up.\n\nIznora",
+      "significance": "critical",
+      "clueValue": 5
+    },
+    {
+      "id": "log_001",
+      "type": "server_log",
+      "category": "Server Logs",
+      "title": "File Access Log - Jan 25",
+      "timestamp": "2024-01-25 23:47:13",
+      "content": "USER: aydanZ (Aydan Zaffran)\nACTION: ACCESS\nFILE: /projects/phoenix/source_code/\nLOCATION: 192.168.1.105 (Office Network)\nSTATUS: SUCCESS\nFILES_ACCESSED: 247 files\nDATA_TRANSFERRED: 2.3 GB",
+      "significance": "critical",
+      "clueValue": 5
+    },
+    {
+      "id": "log_002",
+      "type": "server_log",
+      "category": "Server Logs",
+      "title": "Login Record - Unusual Time",
+      "timestamp": "2024-01-25 23:15:42",
+      "content": "USER: aydanZ\nACTION: LOGIN\nLOCATION: 192.168.1.105\nDEVICE: WORKSTATION-07\nTIME: 23:15:42 (After hours)\nSTATUS: SUCCESS",
+      "significance": "critical",
+      "clueValue": 4
+    },
+    {
+      "id": "log_003",
+      "type": "server_log",
+      "category": "Server Logs",
+      "title": "VPN Connection Log",
+      "timestamp": "2024-01-25 23:10:00",
+      "content": "USER: aydanZ\nACTION: VPN_CONNECT\nSOURCE_IP: 10.45.23.188 (External)\nDESTINATION: Corporate Network\nSTATUS: SUCCESS\nNOTE: Connection from residential IP range",
+      "significance": "neutral",
+      "clueValue": 3
+    },
+    {
+      "id": "log_004",
+      "type": "server_log",
+      "category": "Server Logs",
+      "title": "Badge Swipe Records",
+      "timestamp": "2024-01-25 22:45:00",
+      "content": "EMPLOYEE: Queen Iznora\nLOCATION: Main Entrance\nACTION: ENTRY\nTIME: 22:45:00\n\nEMPLOYEE: Queen Iznora\nLOCATION: Server Room Floor\nACTION: ENTRY\nTIME: 23:05:00",
+      "significance": "critical",
+      "clueValue": 5
+    },
+    {
+      "id": "file_001",
+      "type": "file_access",
+      "category": "File Access Records",
+      "title": "Workstation Activity - WS-07",
+      "content": "WORKSTATION: WORKSTATION-07\nASSIGNED_TO: Queen Iznora\nDATE: 2024-01-25\n\nACTIVITY LOG:\n23:20 - User login (aydanZ)\n23:25 - File explorer opened\n23:30 - Network drive accessed\n23:47 - Large file transfer initiated\n00:15 - User logout",
+      "significance": "critical",
+      "clueValue": 5
+    },
+    {
+      "id": "file_002",
+      "type": "file_access",
+      "category": "File Access Records",
+      "title": "Deleted File Recovery",
+      "content": "RECOVERY SCAN RESULTS:\n\nUser: aydanZ\nDeleted: 2024-01-26 00:20:15\nRecovered: transfer_log.txt\n\nContents:\nTransfer to external drive E:\\ completed\nFiles: 247 source files\nSize: 2.3 GB\nTime: 23:47-00:12",
+      "significance": "critical",
+      "clueValue": 4
+    },
+    {
+      "id": "file_003",
+      "type": "file_access",
+      "category": "File Access Records",
+      "title": "Permission Changes",
+      "content": "PERMISSION AUDIT LOG:\n\nDATE: 2024-01-20\nUSER: aydanZ\nACTION: No permission changes\nNOTE: Account credentials may have been compromised\n\nSECURITY ALERT: Phishing email detected in Aydan Zaffran's inbox on 2024-01-18",
+      "significance": "critical",
+      "clueValue": 5
+    },
+    {
+      "id": "profile_sarah",
+      "type": "profile",
+      "category": "Employee Profiles",
+      "title": "Rhea Medina - Profile",
+      "content": "NAME: Rhea Medina\nROLE: Senior Developer\nYEARS_AT_COMPANY: 5\nACCESS_LEVEL: Standard Developer\n\nRECENT_ACTIVITY:\n- Passed over for promotion (Jan 2024)\n- Performance reviews: Excellent\n- No financial issues noted\n- Regular work hours\n\nSECURITY_CLEARANCE: Level 2\nPROJECT_ACCESS: Phoenix (Read/Write)",
+      "significance": "neutral",
+      "clueValue": 2
+    },
+    {
+      "id": "profile_marcus",
+      "type": "profile",
+      "category": "Employee Profiles",
+      "title": "Aydan Zaffran - Profile",
+      "content": "NAME: Aydan Zaffran\nROLE: IT Administrator\nYEARS_AT_COMPANY: 7\nACCESS_LEVEL: Full System Admin\n\nRECENT_ACTIVITY:\n- No disciplinary issues\n- Performance reviews: Good\n- No financial issues noted\n- Victim of phishing attempt (Jan 18)\n\nSECURITY_CLEARANCE: Level 4 (Highest)\nPROJECT_ACCESS: All systems",
+      "significance": "neutral",
+      "clueValue": 3
+    },
+    {
+      "id": "profile_jennifer",
+      "type": "profile",
+      "category": "Employee Profiles",
+      "title": "Queen Iznora - Profile",
+      "content": "NAME: Queen Iznora\nROLE: Project Manager\nYEARS_AT_COMPANY: 4\nACCESS_LEVEL: Project Management\n\nRECENT_ACTIVITY:\n- Recent divorce (Dec 2023)\n- Financial difficulties reported\n- Working late frequently\n- Performance reviews: Satisfactory\n\nSECURITY_CLEARANCE: Level 3\nPROJECT_ACCESS: Phoenix (Read-only)\nNOTE: Does not have direct code access",
+      "significance": "critical",
+      "clueValue": 4
+    },
+    {
+      "id": "profile_david",
+      "type": "profile",
+      "category": "Employee Profiles",
+      "title": "Aqeef Ardan - Profile",
+      "content": "NAME: Aqeef Ardan\nROLE: Security Analyst\nYEARS_AT_COMPANY: 3\nACCESS_LEVEL: Security Admin\n\nRECENT_ACTIVITY:\n- Discovered the breach\n- Performance reviews: Excellent\n- No financial issues noted\n- Regular security audits\n\nSECURITY_CLEARANCE: Level 4\nPROJECT_ACCESS: All systems (monitoring only)\nNOTE: Reported breach on Jan 26",
+      "significance": "neutral",
+      "clueValue": 2
+    }
+  ],
+  
+  "settings": {
+    "hintsEnabled": true,
+    "difficultyLevel": "medium",
+    "boardBackgroundColor": "#8B6F47",
+    "evidenceCardColor": "#ffffff",
+    "connectionLineColor": "#d32f2f"
+  }
+}

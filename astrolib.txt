@@ -1,0 +1,136 @@
+// Asset Map (Read-Only)
+// Edit assets in the Media tab.
+// Use these IDs alongside lib to reference assets in your code:
+//
+// Example: lib.getAsset["player_sprite"]
+
+const assets = {
+  "detective_board_background": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/detective_board_background_dc124e1e-f677-4ad8-9380-ebdca03c11df.webp",
+    "type": "image",
+    "aspect_ratio": [
+      1024,
+      1024
+    ]
+  },
+  "suspect_sarah_chen": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/suspect_sarah_chen_58f9fcea-77a6-434e-94d2-8e4d815379a4.webp",
+    "type": "image",
+    "aspect_ratio": [
+      972,
+      1018
+    ]
+  },
+  "suspect_marcus_rodriguez": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/suspect_marcus_rodriguez_8d4e97a9-a238-4e7d-a77e-23e2dd0bc36b.webp",
+    "type": "image",
+    "aspect_ratio": [
+      1020,
+      998
+    ]
+  },
+  "suspect_jennifer_park": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/suspect_jennifer_park_ce779d01-0a29-42e1-96f1-2f0489ca79dd.webp",
+    "type": "image",
+    "aspect_ratio": [
+      977,
+      1024
+    ]
+  },
+  "suspect_david_kim": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/suspect_david_kim_de6a33c7-f5bd-4f5b-a4af-e307703e0e2d.webp",
+    "type": "image",
+    "aspect_ratio": [
+      887,
+      1011
+    ]
+  },
+  "evidence_card_frame": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/evidence_card_frame_09add52e-7f00-48d5-b1c3-767645d77744.webp",
+    "type": "image",
+    "aspect_ratio": [
+      677,
+      796
+    ]
+  },
+  "icon_email": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_email_cf7698bf-4712-4d22-98f8-f332e6709dc4.webp",
+    "type": "image",
+    "aspect_ratio": [
+      685,
+      524
+    ]
+  },
+  "icon_server_log": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_server_log_01f3060d-ef16-4a04-9e95-c3fd4112a930.webp",
+    "type": "image",
+    "aspect_ratio": [
+      626,
+      477
+    ]
+  },
+  "icon_file_access": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_file_access_bfeaa2e1-7046-4fe4-88bf-8d2075d425e2.webp",
+    "type": "image",
+    "aspect_ratio": [
+      557,
+      686
+    ]
+  },
+  "icon_profile": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_profile_b65b00c9-6e57-4fd4-b40b-9ef8d26143a9.webp",
+    "type": "image",
+    "aspect_ratio": [
+      694,
+      730
+    ]
+  },
+  "icon_folder": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_folder_fe9417c5-4a1c-4689-b54c-c0219fec34e3.webp",
+    "type": "image",
+    "aspect_ratio": [
+      796,
+      620
+    ]
+  },
+  "push_pin_red": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/push_pin_red_718c8665-1224-4e45-af8d-5e1aa24184cb.webp",
+    "type": "image",
+    "aspect_ratio": [
+      508,
+      820
+    ]
+  },
+  "background_ambient": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/background_ambient_3d4c0d19-68af-436e-a26c-a0472f41e6f6.webp",
+    "type": "image",
+    "aspect_ratio": [
+      1536,
+      1024
+    ]
+  },
+  "sound_evidence_place": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sound_evidence_place_3105123d-3397-4bf5-aae6-e2bd0b109564.mp3",
+    "type": "audio"
+  },
+  "sound_connection_draw": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sound_connection_draw_1de60f59-8723-439e-897f-13b8f6b22bd5.mp3",
+    "type": "audio"
+  },
+  "sound_evidence_select": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sound_evidence_select_bcc5757f-6dd2-48a4-92a3-c0082da5f4b4.mp3",
+    "type": "audio"
+  },
+  "sound_correct_accusation": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sound_correct_accusation_cc4f1b65-4a87-4f2c-8138-17bb2737b3ae.mp3",
+    "type": "audio"
+  },
+  "sound_wrong_accusation": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sound_wrong_accusation_f1ddb916-5aaf-40c6-9f0d-268e8d5cab11.mp3",
+    "type": "audio"
+  },
+  "music_investigation_ambient": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/music_investigation_ambient_98404853-516d-4eb5-89cd-a8b939487b97.mp3",
+    "type": "audio"
+  }
+};
